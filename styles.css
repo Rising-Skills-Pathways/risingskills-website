@@ -568,3 +568,36 @@ a.gallery-item { display: block; }
 .event-actions { display: flex; flex-wrap: wrap; gap: 12px; }
 .event-partner { margin-top: 18px; font-size: 13px; color: var(--text-soft); }
 .event-section.is-past { display: none; }
+
+/* -------------------- programmes (programs page + home) -------------------- */
+.path-grid.three { grid-template-columns: repeat(3, 1fr); }
+.path-grid.three .path-card { display: flex; flex-direction: column; }
+.path-grid.three .path-card .btn { margin-top: auto; align-self: flex-start; }
+.programme-jump { display: flex; flex-wrap: wrap; gap: 10px; margin-top: -6px; margin-bottom: 10px; }
+.programme-jump a {
+  display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 999px;
+  border: 1px solid var(--line); background: var(--paper-raised); font-size: 14px; font-weight: 600; color: var(--ink);
+}
+.programme-jump a:hover { border-color: var(--ink); }
+.programme-jump .dot { width: 9px; height: 9px; border-radius: 50%; }
+.programme { scroll-margin-top: 90px; }
+.track-card .card-link { margin-top: 12px; }
+.track-card .card-link a { color: var(--green-deep); font-weight: 600; font-size: 14.5px; text-decoration: underline; text-underline-offset: 2px; }
+.status-pill {
+  display: inline-block; vertical-align: middle; margin-left: 10px; padding: 5px 12px; border-radius: 999px;
+  font-family: var(--font-mono); font-size: 11.5px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase;
+  background: var(--yellow); color: var(--ink);
+}
+
+/* -------------------- gallery: workshop feature (text + video) -------------------- */
+.workshop-feature {
+  display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr); gap: 44px; align-items: center;
+  background: var(--paper-raised); border: 1px solid var(--line); border-radius: var(--radius-l); padding: 34px;
+}
+.workshop-feature + .workshop-feature { margin-top: 24px; }
+.workshop-text .tag { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--green-deep); }
+.workshop-text h3 { font-size: 24px; margin: 10px 0 12px; }
+.workshop-text > p { color: var(--text-soft); margin-bottom: 20px; }
+.workshop-video { width: 100%; max-width: 320px; margin-left: auto; aspect-ratio: 9 / 16; border-radius: var(--radius-m); overflow: hidden; background: var(--ink); }
+.workshop-video.landscape { max-width: none; aspect-ratio: 16 / 9; }
+.workshop-video iframe { width: 100%; height: 100%; border: 0; display: block; }

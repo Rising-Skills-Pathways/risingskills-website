@@ -56,9 +56,12 @@
 
   .values-grid { grid-template-columns: 1fr; }
   .track-grid { grid-template-columns: 1fr; }
+  .path-grid.three { grid-template-columns: 1fr; }
   .story-grid { grid-template-columns: 1fr; }
   .contact-grid { grid-template-columns: 1fr; }
   .event-card { grid-template-columns: 1fr; gap: 26px; padding: 22px; }
+  .workshop-feature { grid-template-columns: 1fr; gap: 26px; padding: 22px; }
+  .workshop-video { margin: 0 auto; }
   .event-flyer { max-width: 420px; margin: 0 auto; width: 100%; }
   .gallery-grid { grid-template-columns: repeat(2, 1fr); }
   .video-grid { grid-template-columns: repeat(2, 1fr); }
@@ -111,7 +114,7 @@
 
 /* -------------------- ≤800px: two-up cards stack -------------------- */
 @media (max-width: 800px) {
-  .path-grid { grid-template-columns: 1fr; }
+  .path-grid, .path-grid.three { grid-template-columns: 1fr; }
 }
 
 /* -------------------- ≤700px: stat strip goes 2x2, series items stack -------------------- */
